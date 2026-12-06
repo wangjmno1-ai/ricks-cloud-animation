@@ -1,0 +1,182 @@
+{
+  "fps": 24,
+  "scenes": [
+    {
+      "id": "normal",
+      "label": "A  正常掉糖",
+      "setting": "shop",
+      "actor": "guest",
+      "hero": "candy-machine",
+      "dressing": [
+        "bag"
+      ],
+      "light": {
+        "mode": "day",
+        "keySource": "窗外日光",
+        "fillSource": "窗侧环境返光",
+        "keyOrigin": [
+          97,
+          261
+        ],
+        "poolCenter": [
+          145,
+          573
+        ],
+        "fillOrigin": [
+          127,
+          367
+        ],
+        "ambient": 1,
+        "keyInitial": 1,
+        "keyActive": 1,
+        "fillInitial": 0.28,
+        "fillAfterKey": 0.28,
+        "fillDelaySec": 0
+      },
+      "motionSignal": {
+        "kind": "candy-dispenser",
+        "pressFrom": 27,
+        "feedDelay": 10,
+        "loaded": true
+      },
+      "beats": [
+        {
+          "action": "establish",
+          "frames": 125,
+          "caption": ""
+        }
+      ],
+      "palette": {
+        "wall": "#387c82",
+        "far": "#375670",
+        "floor": "#575077",
+        "front": "#2a2d51",
+        "work": "#927178",
+        "edge": "#c39288",
+        "accent": "#de839c",
+        "shade": "#282449",
+        "key": "#ffc185",
+        "fill": "#5ab3e1"
+      },
+      "colorIntent": "旧样例的显式复现色卡，只为保持回归对照，不可按场景名自动套用。"
+    },
+    {
+      "id": "late",
+      "label": "B  晚掉糖",
+      "setting": "shop",
+      "actor": "guest",
+      "hero": "candy-machine",
+      "dressing": [
+        "bag"
+      ],
+      "light": {
+        "mode": "day",
+        "keySource": "窗外日光",
+        "fillSource": "窗侧环境返光",
+        "keyOrigin": [
+          97,
+          261
+        ],
+        "poolCenter": [
+          145,
+          573
+        ],
+        "fillOrigin": [
+          127,
+          367
+        ],
+        "ambient": 1,
+        "keyInitial": 1,
+        "keyActive": 1,
+        "fillInitial": 0.28,
+        "fillAfterKey": 0.28,
+        "fillDelaySec": 0
+      },
+      "motionSignal": {
+        "kind": "candy-dispenser",
+        "pressFrom": 27,
+        "feedDelay": 31,
+        "loaded": true
+      },
+      "beats": [
+        {
+          "action": "establish",
+          "frames": 125,
+          "caption": ""
+        }
+      ],
+      "palette": {
+        "wall": "#387c82",
+        "far": "#375670",
+        "floor": "#575077",
+        "front": "#2a2d51",
+        "work": "#927178",
+        "edge": "#c39288",
+        "accent": "#de839c",
+        "shade": "#282449",
+        "key": "#ffc185",
+        "fill": "#5ab3e1"
+      },
+      "colorIntent": "旧样例的显式复现色卡，只为保持回归对照，不可按场景名自动套用。"
+    },
+    {
+      "id": "empty",
+      "label": "C  没掉糖",
+      "setting": "shop",
+      "actor": "guest",
+      "hero": "candy-machine",
+      "dressing": [
+        "bag"
+      ],
+      "light": {
+        "mode": "day",
+        "keySource": "窗外日光",
+        "fillSource": "窗侧环境返光",
+        "keyOrigin": [
+          97,
+          261
+        ],
+        "poolCenter": [
+          145,
+          573
+        ],
+        "fillOrigin": [
+          127,
+          367
+        ],
+        "ambient": 1,
+        "keyInitial": 1,
+        "keyActive": 1,
+        "fillInitial": 0.28,
+        "fillAfterKey": 0.28,
+        "fillDelaySec": 0
+      },
+      "motionSignal": {
+        "kind": "candy-dispenser",
+        "pressFrom": 27,
+        "feedDelay": 10,
+        "loaded": false
+      },
+      "beats": [
+        {
+          "action": "establish",
+          "frames": 125,
+          "caption": ""
+        }
+      ],
+      "palette": {
+        "wall": "#387c82",
+        "far": "#375670",
+        "floor": "#575077",
+        "front": "#2a2d51",
+        "work": "#927178",
+        "edge": "#c39288",
+        "accent": "#de839c",
+        "shade": "#282449",
+        "key": "#ffc185",
+        "fill": "#5ab3e1"
+      },
+      "colorIntent": "旧样例的显式复现色卡，只为保持回归对照，不可按场景名自动套用。"
+    }
+  ]
+}

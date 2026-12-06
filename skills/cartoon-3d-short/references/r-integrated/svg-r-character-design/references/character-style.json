@@ -1,0 +1,335 @@
+{
+  "name": "大头简脸，发衣定角色",
+  "status": "saved_standalone_static_not_integrated",
+  "identity_locked": [
+    "character_id",
+    "face_outline",
+    "hair_silhouette",
+    "hairline",
+    "costume_shape",
+    "role_marker",
+    "base_palette"
+  ],
+  "pose_variable": [
+    "brows",
+    "eyes",
+    "pupils",
+    "mouth",
+    "head_tilt",
+    "arms",
+    "body_weight"
+  ],
+  "view_specs": [
+    "allowed_angle",
+    "shot_size",
+    "side_back_if_needed"
+  ],
+  "inputs": [
+    "story_role",
+    "era_and_setting",
+    "shot_angle",
+    "shot_size",
+    "action_readout",
+    "face_expression",
+    "reference_ids"
+  ],
+  "rules": [
+    {
+      "id": "clear-role-silhouette",
+      "refs": [
+        "team-a",
+        "lottery-a",
+        "lottery-b",
+        "historic",
+        "bowtie",
+        "strawhat"
+      ],
+      "reject": "同头同衣只改颜色",
+      "require": "至少一个头部区别和一个衣形区别"
+    },
+    {
+      "id": "quiet-face",
+      "refs": [
+        "kitchen-b",
+        "chef-a",
+        "chef-b",
+        "lottery-b",
+        "striped"
+      ],
+      "reject": "眼口被装饰夺走重点",
+      "require": "眉眼口优先，内部线删到可读"
+    },
+    {
+      "id": "same-identity-across-shots",
+      "refs": [
+        "team-a",
+        "team-b",
+        "kitchen-a",
+        "kitchen-b",
+        "chef-a",
+        "chef-b",
+        "lottery-c"
+      ],
+      "reject": "跨镜换关键发衣或跨角重画成另一人",
+      "require": "同一角色卡，变化落在可独立替换的表演层"
+    },
+    {
+      "id": "view-support-do-not-fake",
+      "refs": [
+        "office-front",
+        "office-back"
+      ],
+      "require": "明显转身需要匹配侧背角度底稿",
+      "limit": "本批办公室两帧不认证为同一人"
+    }
+  ],
+  "gates": [
+    "silhouette_role_separation",
+    "face_readability_at_planned_shot_size",
+    "same_identity",
+    "static_svg_integrity",
+    "motion_not_passed_without_continuous_clip"
+  ],
+  "evidence": [
+    {
+      "id": "team-a",
+      "label": "三人并排，身份靠不同大形",
+      "video_id": "NpRAk-5VKlo",
+      "frame_zero_based": 331,
+      "second_30fps": 11.033,
+      "roi_xyxy_norm": [
+        0.015,
+        0.31,
+        0.99,
+        0.79
+      ],
+      "observation": "帽与红制服、黄衣短发、高束棕发和紫上衣在同一场景可区分。",
+      "limit": "在这个镜头不能保证每件配饰的真实材质。",
+      "evidence_path": "evidence/NpRAk-5VKlo_F331.jpg"
+    },
+    {
+      "id": "team-b",
+      "label": "同组三人，姿态与脸变",
+      "video_id": "NpRAk-5VKlo",
+      "frame_zero_based": 391,
+      "second_30fps": 13.033,
+      "roi_xyxy_norm": [
+        0.015,
+        0.28,
+        0.99,
+        0.79
+      ],
+      "observation": "同组帽、发、衣保留；黄衣角色嘴张开，肢体位置变化。",
+      "limit": "两张截帧不足以判定动作起点和先后。",
+      "evidence_path": "evidence/NpRAk-5VKlo_F391.jpg"
+    },
+    {
+      "id": "kitchen-a",
+      "label": "同人 A：厨房里较远",
+      "video_id": "nzbkkEZFM8g",
+      "frame_zero_based": 342,
+      "second_30fps": 11.4,
+      "roi_xyxy_norm": [
+        0.045,
+        0.36,
+        0.41,
+        0.74
+      ],
+      "observation": "棕色发块、圆眼镜、青绿上衣，身形偏细；五官较小。",
+      "limit": "两个视角不是完整正侧背设定。",
+      "evidence_path": "evidence/nzbkkEZFM8g_F342.jpg"
+    },
+    {
+      "id": "kitchen-b",
+      "label": "同人 B：切近后",
+      "video_id": "nzbkkEZFM8g",
+      "frame_zero_based": 444,
+      "second_30fps": 14.8,
+      "roi_xyxy_norm": [
+        0.22,
+        0.37,
+        0.68,
+        0.87
+      ],
+      "observation": "眼镜、发块与上衣仍是识别点；靠近后眼口信号更明显。",
+      "limit": "不能证明作者使用原封不动的一张脸图。",
+      "evidence_path": "evidence/nzbkkEZFM8g_F444.jpg"
+    },
+    {
+      "id": "chef-a",
+      "label": "同人 A：高白帽、直身",
+      "video_id": "Mz72MuPgnGY",
+      "frame_zero_based": 1340,
+      "second_30fps": 44.667,
+      "roi_xyxy_norm": [
+        0.29,
+        0.23,
+        0.76,
+        0.66
+      ],
+      "observation": "高白帽和白衣的外轮廓在中景先可读，手臂简化。",
+      "limit": "只按画面可见位置描述。",
+      "evidence_path": "evidence/Mz72MuPgnGY_F1340.jpg"
+    },
+    {
+      "id": "chef-b",
+      "label": "同人 B：下压眉眼、手靠罐",
+      "video_id": "Mz72MuPgnGY",
+      "frame_zero_based": 1400,
+      "second_30fps": 46.667,
+      "roi_xyxy_norm": [
+        0.25,
+        0.12,
+        0.81,
+        0.72
+      ],
+      "observation": "帽形和发衣识别不变；眉形、眼口和手的位置改变。",
+      "limit": "不是同机位且截帧不证明抓握连续性。",
+      "evidence_path": "evidence/Mz72MuPgnGY_F1400.jpg"
+    },
+    {
+      "id": "office-front",
+      "label": "另一个造型：衬衫领带",
+      "video_id": "0m6G8pDtzNs",
+      "frame_zero_based": 858,
+      "second_30fps": 28.6,
+      "roi_xyxy_norm": [
+        0.37,
+        0.35,
+        0.77,
+        0.83
+      ],
+      "observation": "浅衬衫、深色领带、短发及瘦高肢体形成轮廓。",
+      "limit": "不和下一帧的背影强认作同一个角色。",
+      "evidence_path": "evidence/0m6G8pDtzNs_F858.jpg"
+    },
+    {
+      "id": "office-back",
+      "label": "背面样本：先靠发块和体态",
+      "video_id": "0m6G8pDtzNs",
+      "frame_zero_based": 894,
+      "second_30fps": 29.8,
+      "roi_xyxy_norm": [
+        0.49,
+        0.35,
+        0.79,
+        0.77
+      ],
+      "observation": "背向看不到眼口，发块、背部浅衣与坐姿仍可读。",
+      "limit": "未核同一人物，不用这组做跨角身份通过。",
+      "evidence_path": "evidence/0m6G8pDtzNs_F894.jpg"
+    },
+    {
+      "id": "lottery-a",
+      "label": "角色区分：大眼镜与工牌",
+      "video_id": "DEe0iKH4KIw",
+      "frame_zero_based": 291,
+      "second_30fps": 9.7,
+      "roi_xyxy_norm": [
+        0.08,
+        0.37,
+        0.59,
+        0.87
+      ],
+      "observation": "棕色大片斜刘海、双圆眼镜与显眼工牌并存，脸部浅色大面。",
+      "limit": "有些小细节受字幕/背景遮挡。",
+      "evidence_path": "evidence/DEe0iKH4KIw_F291.jpg"
+    },
+    {
+      "id": "lottery-b",
+      "label": "角色区分：翘发与红衣",
+      "video_id": "VKsamN3Fk4U",
+      "frame_zero_based": 5,
+      "second_30fps": 0.167,
+      "roi_xyxy_norm": [
+        0.22,
+        0.36,
+        0.7,
+        0.72
+      ],
+      "observation": "头顶明显多一撮上翘发束，红衣与胸牌交代店员；眼眉更细省。",
+      "limit": "不同片，不比较像素级头宽。",
+      "evidence_path": "evidence/VKsamN3Fk4U_F5.jpg"
+    },
+    {
+      "id": "lottery-c",
+      "label": "同一柜台角色复核",
+      "video_id": "VKsamN3Fk4U",
+      "frame_zero_based": 17,
+      "second_30fps": 0.567,
+      "roi_xyxy_norm": [
+        0.22,
+        0.35,
+        0.7,
+        0.72
+      ],
+      "observation": "翘发、红衣与胸牌在下一帧段保留；口形可变。",
+      "limit": "不把很短的帧距当完整转头。",
+      "evidence_path": "evidence/VKsamN3Fk4U_F17.jpg"
+    },
+    {
+      "id": "historic",
+      "label": "时代造型：发冠、长袍一块读",
+      "video_id": "VS1Z_Q-Klt8",
+      "frame_zero_based": 136,
+      "second_30fps": 4.533,
+      "roi_xyxy_norm": [
+        0.08,
+        0.36,
+        0.6,
+        0.94
+      ],
+      "observation": "盘起头发的发冠与蓝色长袍金边，和短上衣人物有明显外轮廓差。",
+      "limit": "不凭造型断定具体历史官阶。",
+      "evidence_path": "evidence/VS1Z_Q-Klt8_F136.jpg"
+    },
+    {
+      "id": "bowtie",
+      "label": "硬帽檐、领结与窄身",
+      "video_id": "5WMQhPObNqQ",
+      "frame_zero_based": 276,
+      "second_30fps": 9.2,
+      "roi_xyxy_norm": [
+        0.23,
+        0.26,
+        0.85,
+        0.96
+      ],
+      "observation": "平顶帽、红色领结和深浅衣面形成区别；五官很少。",
+      "limit": "局部脚在画边，不用它估计头身比。",
+      "evidence_path": "evidence/5WMQhPObNqQ_F276.jpg"
+    },
+    {
+      "id": "strawhat",
+      "label": "长帽檐、背带装与细腿",
+      "video_id": "5WMQhPObNqQ",
+      "frame_zero_based": 500,
+      "second_30fps": 16.667,
+      "roi_xyxy_norm": [
+        0.14,
+        0.34,
+        0.66,
+        0.91
+      ],
+      "observation": "长而横的草帽轮廓与蓝色背带装，不同于平顶帽领结剪影。",
+      "limit": "同片不同造型，不假定年龄身份。",
+      "evidence_path": "evidence/5WMQhPObNqQ_F500.jpg"
+    },
+    {
+      "id": "striped",
+      "label": "高识别配饰：宽条纹帽",
+      "video_id": "GM9UKnZ6JFw",
+      "frame_zero_based": 498,
+      "second_30fps": 16.6,
+      "roi_xyxy_norm": [
+        0.26,
+        0.54,
+        0.99,
+        0.98
+      ],
+      "observation": "红白大条纹包住宽帽身，和稀疏眼口形成主次。",
+      "limit": "图像裁切，不能估算全身。",
+      "evidence_path": "evidence/GM9UKnZ6JFw_F498.jpg"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "side": {
+    "name": "大片侧扫",
+    "ref": "DEe0iKH4KIw_F291",
+    "roi": [
+      0.11,
+      0.407,
+      0.403,
+      0.552
+    ],
+    "rule": "一侧宽面压过额头；斜分线走向另一边",
+    "only_hair_changed": true,
+    "monotone_mask_equals_color": true
+  },
+  "curl": {
+    "name": "偏心翘卷",
+    "ref": "VKsamN3Fk4U_F5",
+    "roi": [
+      0.35,
+      0.36,
+      0.68,
+      0.499
+    ],
+    "rule": "一撮长弯露出头顶；发际线不是尖刺",
+    "only_hair_changed": true,
+    "monotone_mask_equals_color": true
+  },
+  "crop": {
+    "name": "贴头短波浪",
+    "ref": "NpRAk-5VKlo_F391",
+    "roi": [
+      0.397,
+      0.377,
+      0.68,
+      0.475
+    ],
+    "rule": "外轮廓低，额前几段短波浪；不重复画整排锯齿",
+    "only_hair_changed": true,
+    "monotone_mask_equals_color": true
+  },
+  "knot": {
+    "name": "偏高束发髻",
+    "ref": "NpRAk-5VKlo_F391",
+    "roi": [
+      0.713,
+      0.313,
+      0.982,
+      0.442
+    ],
+    "rule": "髻在头顶偏一侧，前发低而宽；远看是两块大形",
+    "only_hair_changed": true,
+    "monotone_mask_equals_color": true
+  }
+}

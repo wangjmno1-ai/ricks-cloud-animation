@@ -1,0 +1,54 @@
+{
+  "name": "minecraft-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minecraft-style voxel renderer for vertical shorts: three.js + React Three Fiber inside Remotion. Ships without any Minecraft textures; you extract them from your own copy of the game.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "mc": "node src/director/mc.ts",
+    "fx": "python scripts/mc_fx_textures.py",
+    "demo": "python demo/build_demo.py",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p src/director",
+    "palette:check": "node scripts/check-palette.mjs",
+    "palette:test": "node --test scripts/check-palette.test.mjs",
+    "palette:stills": "node checkout-palette-stills.mjs",
+    "checkout:render": "node checkout-render.mjs && python checkout-finish.py",
+    "camera:plan": "node scripts/checkout-camera-plan.mjs",
+    "camera:test": "node --test scripts/checkout-camera.test.mjs scripts/evidence-cuts.test.mjs",
+    "camera:stills": "node checkout-auto-stills.mjs",
+    "camera:render": "node checkout-auto-render.mjs && AUTO_CAMERA=1 python checkout-finish.py",
+    "reference:stills": "node reference-stage-stills.mjs",
+    "reference:test": "node --test scripts/reference-stage.test.mjs",
+    "director:studio": "remotion studio src/index.ts",
+    "director:plan": "node scripts/director-r.mjs plan",
+    "director:test": "node --test scripts/director-r.test.mjs",
+    "director:render": "node scripts/director-r.mjs render",
+    "render": "node scripts/director-r.mjs render"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.540",
+    "@remotion/cli": "4.0.540",
+    "@remotion/renderer": "4.0.540",
+    "@remotion/three": "4.0.540",
+    "postprocessing": "6.36.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.540",
+    "three": "0.170.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.0",
+    "@types/three": "^0.170.0",
+    "typescript": "^7.0.2"
+  },
+  "overrides": {
+    "n8ao": "1.10.3"
+  }
+}

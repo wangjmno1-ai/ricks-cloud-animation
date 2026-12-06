@@ -1,0 +1,79 @@
+{
+  "fps": 24,
+  "scenes": [
+    {
+      "id": "bench-after-close",
+      "setting": "workshop",
+      "actor": "apprentice",
+      "hero": "vise",
+      "light": {
+        "mode": "practical",
+        "keySource": "工作台灯",
+        "fillSource": "窗侧环境返光",
+        "keyOrigin": [
+          368,
+          437
+        ],
+        "poolCenter": [
+          325,
+          603
+        ],
+        "fillOrigin": [
+          127,
+          367
+        ],
+        "ambient": 0.43,
+        "keyInitial": 0,
+        "keyActive": 1,
+        "fillInitial": 0.1,
+        "fillAfterKey": 0.68,
+        "fillDelaySec": 2,
+        "fixture": "junction-lamp"
+      },
+      "beats": [
+        {
+          "action": "establish",
+          "frames": 36,
+          "caption": "收工前，学徒回到修理台。"
+        },
+        {
+          "action": "approach",
+          "frames": 36,
+          "caption": "他朝修理台靠近。"
+        },
+        {
+          "action": "interact",
+          "frames": 36,
+          "target": "apprentice",
+          "event": "key-on",
+          "eventAt": 24,
+          "caption": "工作灯啪地亮了。"
+        },
+        {
+          "action": "reveal",
+          "frames": 48,
+          "target": "vise",
+          "caption": "这才看清，是那把台钳。"
+        },
+        {
+          "action": "resolve",
+          "frames": 48,
+          "caption": "灯照着桌面，冷窗留在后面。"
+        }
+      ],
+      "palette": {
+        "wall": "#425673",
+        "far": "#2b3457",
+        "floor": "#353054",
+        "front": "#211e43",
+        "work": "#936857",
+        "edge": "#bc8c73",
+        "accent": "#82aeb4",
+        "shade": "#252249",
+        "key": "#ffbb73",
+        "fill": "#6bc9ef"
+      },
+      "colorIntent": "旧样例的显式复现色卡，只为保持回归对照，不可按场景名自动套用。"
+    }
+  ]
+}

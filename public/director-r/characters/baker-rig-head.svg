@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="365" viewBox="0 0 280 365">
+<title>面包坊店员，卡通轮廓版</title>
+<g id="head">
+ <path fill="#f7f1ec" stroke="#282341" stroke-width="7" stroke-linejoin="round" d="M81 100q2-30 29-43 34-13 67 0 30 16 30 48 2 41-32 54-34 11-67-4-28-17-27-55z" />
+ <path fill="#dfd8ea" d="M90 108q13 30 49 39 35 5 58-12-5 15-25 21-32 12-64-5-16-10-18-43z" />
+ <path fill="#dca0a0" d="M91 119q7-7 17 0l-1 5-14 2zm82 9q7-9 21-7l2 6-11 4z" />
+</g>
+<g id="hair" stroke="#282341" stroke-width="6" stroke-linejoin="round">
+ <path fill="#754357" d="M105 59Q91 45 111 24q13-14 38-12 19 5 22 17 4 11-7 20l-12 10z" />
+ <path fill="#9f5b58" d="M77 96q-3-30 21-48 21-17 58-12 35 3 48 34l4 28q-12-3-20-15l-8-13q-28 21-56 17l-27-5q-5 11-16 16z" />
+ <path fill="#c38060" stroke="none" d="M90 73q18-26 53-27 21-1 38 10-24-2-47 11-27 10-44 6z" />
+ <path fill="#dab174" stroke-width="3" d="M108 47q20-11 47-12l7 6-4 4q-21 1-44 11z" />
+</g>
+</svg>

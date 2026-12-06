@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="365" viewBox="0 0 280 365">
+<title>面包坊店员，卡通轮廓版</title>
+<g id="legs-shoes" stroke="#282341" stroke-width="10" stroke-linecap="round" fill="none">
+ <path d="M118 251q-4 31-19 75m52-75q17 41 35 71" />
+ <path d="M80 330q9-11 21-5m66 4q13-9 23-6" />
+</g>
+<g id="coat" stroke="#282341" stroke-linejoin="round" stroke-width="6">
+ <path fill="#de765e" d="M103 147q24-9 62 2 20 16 22 40l9 60q-54 24-102-1l3-58z" />
+ <path fill="#b95658" stroke="none" d="M173 158q17 19 16 51l6 39-23 11-15-17z" />
+ <path fill="#63966d" d="M111 171l23 11 22-13 21 53-2 30q-39 13-68-4l-2-44z" />
+ <path fill="#92ae71" stroke="none" d="M113 184l22 8 13-7 4 39-7 26-33-2z" />
+ <path fill="#dbc87b" stroke-width="3" d="M119 211l30-2 3 17-12 11-18-5z" />
+ <path fill="#eab47a" stroke-width="4" d="M109 147q28 12 61 0l4 14-39 12-30-13z" />
+</g>
+<g id="far-arm" stroke="#282341" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+ <path fill="#cc655c" d="M107 169Q88 166 81 189l-8 23 13 12q13-19 21-37z" />
+ <path fill="#f5e4d5" d="M75 205q-15 5-15 15l8 9q14 5 19-7l-4-10z" />
+</g>
+</svg>

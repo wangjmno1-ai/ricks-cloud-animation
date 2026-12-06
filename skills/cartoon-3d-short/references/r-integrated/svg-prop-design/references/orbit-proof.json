@@ -1,0 +1,43 @@
+{
+  "frames": 132,
+  "cuts": 0,
+  "minEnvelopeMarginPx": 12.4,
+  "samples": [
+    {
+      "f": 0,
+      "angleDeg": 0,
+      "carWorldZ": 0,
+      "estimatedPxFromFrameEdge": 22.3
+    },
+    {
+      "f": 33,
+      "angleDeg": 13.91,
+      "carWorldZ": 2.75,
+      "estimatedPxFromFrameEdge": 24.7
+    },
+    {
+      "f": 60,
+      "angleDeg": 41,
+      "carWorldZ": 5,
+      "estimatedPxFromFrameEdge": 19.6
+    },
+    {
+      "f": 90,
+      "angleDeg": 71.64,
+      "carWorldZ": 7.5,
+      "estimatedPxFromFrameEdge": 22.8
+    },
+    {
+      "f": 125,
+      "angleDeg": 86.4,
+      "carWorldZ": 10.42,
+      "estimatedPxFromFrameEdge": 12.4
+    },
+    {
+      "f": 131,
+      "angleDeg": 86.4,
+      "carWorldZ": 10.92,
+      "estimatedPxFromFrameEdge": 12.4
+    }
+  ]
+}

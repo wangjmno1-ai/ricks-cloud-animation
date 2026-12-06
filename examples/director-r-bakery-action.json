@@ -1,0 +1,64 @@
+{
+  "fps": 24,
+  "scenes": [
+    {
+      "id": "bakery-cookie-carton",
+      "setting": "bakery",
+      "actor": "baker",
+      "hero": "cookie-ramp",
+      "dressing": [
+        "jug",
+        "bag"
+      ],
+      "light": {
+        "mode": "day",
+        "keySource": "窗外日光",
+        "fillSource": "窗侧环境返光",
+        "keyOrigin": [
+          97,
+          261
+        ],
+        "poolCenter": [
+          145,
+          573
+        ],
+        "fillOrigin": [
+          127,
+          367
+        ],
+        "ambient": 1,
+        "keyInitial": 1,
+        "keyActive": 1,
+        "fillInitial": 0.28,
+        "fillAfterKey": 0.28,
+        "fillDelaySec": 0
+      },
+      "motionSignal": {
+        "kind": "cookie-slide",
+        "liftFrom": 49,
+        "stocked": true
+      },
+      "beats": [
+        {
+          "action": "establish",
+          "frames": 192,
+          "caption": ""
+        }
+      ],
+      "palette": {
+        "wall": "#776080",
+        "far": "#50486e",
+        "floor": "#4b4269",
+        "front": "#292944",
+        "work": "#ad7563",
+        "edge": "#d5a180",
+        "accent": "#d9938e",
+        "shade": "#29264b",
+        "key": "#ffcc83",
+        "fill": "#74cdec"
+      },
+      "colorIntent": "旧样例的显式复现色卡，只为保持回归对照，不可按场景名自动套用。",
+      "cartonFinish": "kraft"
+    }
+  ]
+}

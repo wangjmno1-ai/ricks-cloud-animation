@@ -1,0 +1,10 @@
+import path from 'node:path';
+import {selectComposition,renderMedia,renderStill} from '@remotion/renderer';
+import {bundle} from '@remotion/bundler';
+import os from 'node:os';
+const ni=os.networkInterfaces.bind(os);
+os.networkInterfaces=()=>{try{return ni()}catch{return {lo:[{address:'127.0.0.1',netmask:'255.0.0.0',family:'IPv4',internal:true,cidr:'127.0.0.1/8',mac:'00:00:00:00:00:00'}]}}};
+const serveUrl=await bundle({entryPoint:path.resolve('src/reference-stage/Room.tsx')});
+const opts={serveUrl,browserExecutable:process.env.CHROME||'/tmp/chromium',chromiumOptions:{gl:'swangle'},forceIPv4:true,timeoutInMilliseconds:90000};
+const comp=await selectComposition({...opts,id:'RicksReferenceStage'});
+await renderStill({...opts,composition:comp,frame:0,imageFormat:'png',output:path.resolve('out/reference-stage/rebuilt.png')});

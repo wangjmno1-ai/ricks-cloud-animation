@@ -1,0 +1,13 @@
+﻿id,role,video_id,frame_0_based,sec_at_30fps,roi_normalized_xyxy,observation,limit,evidence_path
+soft-a,main,NpRAk-5VKlo,331,11.033,"[0.04, 0.035, 0.84, 0.174]",斜肩与鼓面；下缘转入暗折面，窄带沿形走。,软包背面、材料、固定方式看不见。,evidence/NpRAk-5VKlo_F331.jpg
+soft-b,main,nzbkkEZFM8g,1350,45.0,"[0.01, 0.36, 0.74, 0.66]",底座、坐垫、靠背、扶手的边界不是一套等圆角。,原片的道具制造方式不可由画面推断。,evidence/nzbkkEZFM8g_F1350.jpg
+hard-a,main,nzbkkEZFM8g,342,11.4,"[0.54, 0.4, 0.99, 0.85]",大门板，窄内沿与底部格栅；磁贴不是通用装饰。,右部接近画边，不补画未见区域。,evidence/nzbkkEZFM8g_F342.jpg
+hard-b,main,0m6G8pDtzNs,894,29.8,"[0.29, 0.45, 0.96, 0.77]",直边、狭窄侧面；暗缝和小把手分层。,视角不同不可换算真实尺寸。,evidence/0m6G8pDtzNs_F894.jpg
+vessel-a,main,Mz72MuPgnGY,1400,46.667,"[0.07, 0.45, 0.82, 0.76]",罐身大面配口沿/底缘，正面标签留给叙事提示。,字样只说明剧情，不照抄。,evidence/Mz72MuPgnGY_F1400.jpg
+vessel-b,main,VS1Z_Q-Klt8,297,9.9,"[0.04, 0.33, 0.99, 0.84]",圆鼓大身和层叠底缘；金色附件有明显亮暗，不是黑轮廓描边。,仅凭画面不能定真实材质；这是近景细节的例外。,evidence/VS1Z_Q-Klt8_F297.jpg
+display-a,main,DEe0iKH4KIw,291,9.7,"[0.42, 0.39, 1, 0.6]",同轮廓盒重复，靠色带区分；货架细亮边把行列分开。,没有证据说所有货架都用固定排数。,evidence/DEe0iKH4KIw_F291.jpg
+display-b,main,VKsamN3Fk4U,5,0.167,"[0.61, 0.4, 1, 0.71]",把标志减为单图和大色条，组比单件更先被读到。,远景背面与吊挂方式未确认。,evidence/VKsamN3Fk4U_F5.jpg
+soft-a,support,NpRAk-5VKlo,391,13.033,,同一壁挂物换镜仍保持双带及包身；蓝件裁切。,support only,evidence/NpRAk-5VKlo_F391.jpg
+soft-b,support,nzbkkEZFM8g,1370,45.667,,沙发换画面仍分出底座、扶手、坐垫；局部被人物挡住。,support only,evidence/nzbkkEZFM8g_F1370.jpg
+hard-b,support,nzbkkEZFM8g,444,14.8,,厨房柜另证：台面横向连成一条明带，门板以细缝与小把手区分。,support only,evidence/nzbkkEZFM8g_F444.jpg
+vessel-a,support,Mz72MuPgnGY,1340,44.667,,远一档主要读出锅、桌和人；不把油罐未入画的细节当画面证据。,support only,evidence/Mz72MuPgnGY_F1340.jpg

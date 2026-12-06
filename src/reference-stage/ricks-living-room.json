@@ -1,0 +1,259 @@
+{
+  "source": "https://www.youtube.com/watch?v=nzbkkEZFM8g",
+  "samplesSeconds": [
+    7,
+    45
+  ],
+  "sampleImageSize": [
+    216,
+    384
+  ],
+  "observed": {
+    "7": {
+      "wall": {
+        "pixel": [
+          76,
+          53
+        ],
+        "displayHex": "#efddd2"
+      },
+      "curtain": {
+        "pixel": [
+          108,
+          102
+        ],
+        "displayHex": "#fcaf2d"
+      },
+      "sofa_front": {
+        "pixel": [
+          174,
+          190
+        ],
+        "displayHex": "#fa422a"
+      },
+      "sofa_shadow": {
+        "pixel": [
+          184,
+          223
+        ],
+        "displayHex": "#7f1f20"
+      },
+      "rug_shade": {
+        "pixel": [
+          151,
+          316
+        ],
+        "displayHex": "#c5b9c6"
+      },
+      "floor": {
+        "pixel": [
+          25,
+          245
+        ],
+        "displayHex": "#cabac1"
+      },
+      "lamp_shade": {
+        "pixel": [
+          77,
+          138
+        ],
+        "displayHex": "#9e9bb6"
+      }
+    },
+    "45": {
+      "wall": {
+        "pixel": [
+          125,
+          38
+        ],
+        "displayHex": "#f2e5ca"
+      },
+      "curtain": {
+        "pixel": [
+          78,
+          102
+        ],
+        "displayHex": "#f5ad1b"
+      },
+      "sofa_seat": {
+        "pixel": [
+          57,
+          178
+        ],
+        "displayHex": "#fd8475"
+      },
+      "rug_light": {
+        "pixel": [
+          131,
+          237
+        ],
+        "displayHex": "#f7e5b7"
+      },
+      "rug_shade": {
+        "pixel": [
+          164,
+          285
+        ],
+        "displayHex": "#c6c4d6"
+      },
+      "floor": {
+        "pixel": [
+          121,
+          348
+        ],
+        "displayHex": "#926c58"
+      },
+      "outer_wall": {
+        "pixel": [
+          137,
+          79
+        ],
+        "displayHex": "#f2d39d"
+      }
+    }
+  },
+  "layout": {
+    "window": [
+      0.48,
+      2.04,
+      -2.056
+    ],
+    "sofa": [
+      -0.48,
+      0,
+      -1.2
+    ],
+    "sofaWidthScale": 0.7,
+    "leftTable": [
+      -1.84,
+      0,
+      -1.17
+    ],
+    "plant": [
+      -2.28,
+      0,
+      -1.43
+    ],
+    "rug": [
+      0.54,
+      0.02,
+      0.25
+    ],
+    "art": [
+      -1.62,
+      2.09,
+      -2.13
+    ],
+    "rightCorner": [
+      1.89,
+      0,
+      -1.24
+    ]
+  },
+  "note": "从 Watch 定点帧观察并重建的近似，并非作者的工程参数。不把参考截图贴进渲染。裸色近似用于独立重建，不直接等于屏幕像素。",
+  "basis": {
+    "tool": "Watch 0.3.2 local",
+    "videoId": "nzbkkEZFM8g",
+    "seconds": [
+      7.0,
+      36.9,
+      45.0,
+      46.9
+    ],
+    "targetSeconds": 45
+  },
+  "palette": {
+    "wall": "#efddd2",
+    "curtain": "#fcaf2d",
+    "sofaBack": "#d84943",
+    "sofaSeat": "#f26958",
+    "sofaBase": "#a93735",
+    "rugBase": "#d4cdd7",
+    "rugBorder": "#ad532e",
+    "floor": "#926c58"
+  },
+  "daylight": {
+    "tint": "#ffe6a0",
+    "patchCenter": [
+      0.53,
+      0.04,
+      0.12
+    ],
+    "patchRotation": -0.33,
+    "patchSize": [
+      2.31,
+      1.88
+    ],
+    "patchOpacity": 0.43
+  },
+  "camera": {
+    "pos": [
+      1.98,
+      4.88,
+      5.29
+    ],
+    "look": [
+      0.36,
+      1.11,
+      -0.22
+    ],
+    "fov": 48,
+    "rollDegrees": -2
+  },
+  "checks": {
+    "foreground": "露出木地板到包边地毯的转折；不放茶几",
+    "middle": "靠左的红沙发、右座人物；两侧有家具",
+    "background": "窗格看得见街道，局部可以看见配套侧家具",
+    "lighting": "浅条纹墙不受整体染黄；窗光落到地毯的一部分"
+  },
+  "screenTones": {
+    "curtain": {
+      "sourceSeconds": 45,
+      "roi": [
+        171,
+        214,
+        209,
+        274
+      ],
+      "mid": "#F6AD18",
+      "shade": "#ECA516",
+      "lit": "#FFC03D"
+    },
+    "sofaSeat": {
+      "sourceSeconds": 45,
+      "roi": [
+        125,
+        448,
+        183,
+        476
+      ],
+      "mid": "#FB8477",
+      "shade": "#F68178",
+      "lit": "#FC857A"
+    },
+    "sofaBack": {
+      "sourceSeconds": 45,
+      "roi": [
+        126,
+        398,
+        187,
+        414
+      ],
+      "mid": "#A52C29",
+      "shade": "#9F2A28",
+      "lit": "#F78575"
+    },
+    "sofaEdge": {
+      "sourceSeconds": 45,
+      "roi": [
+        123,
+        481,
+        174,
+        492
+      ],
+      "mid": "#782937",
+      "shade": "#381E2C",
+      "lit": "#9A343B"
+    }
+  }
+}

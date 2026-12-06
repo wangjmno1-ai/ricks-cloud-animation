@@ -1,0 +1,72 @@
+{
+  "fps": 24,
+  "scenes": [
+    {
+      "id": "night-bakery-seven",
+      "label": "夜班面包坊",
+      "setting": "bakery",
+      "actor": "baker",
+      "hero": "cookie-ramp",
+      "light": {
+        "mode": "practical",
+        "keySource": "台面青绿检视灯",
+        "fillSource": "后墙窗外的蓝光",
+        "keyOrigin": [
+          434,
+          410
+        ],
+        "poolCenter": [
+          391,
+          576
+        ],
+        "fillOrigin": [
+          127,
+          367
+        ],
+        "ambient": 0.56,
+        "keyInitial": 0,
+        "keyActive": 1,
+        "fillInitial": 0.23,
+        "fillAfterKey": 0.71,
+        "fillDelaySec": 2,
+        "fixture": "mint-task-lamp"
+      },
+      "motionSignal": {
+        "kind": "cookie-slide",
+        "liftFrom": 52,
+        "stocked": true
+      },
+      "beats": [
+        {
+          "action": "establish",
+          "frames": 25
+        },
+        {
+          "action": "interact",
+          "frames": 27,
+          "event": "key-on",
+          "eventAt": 2
+        },
+        {
+          "action": "resolve",
+          "frames": 140
+        }
+      ],
+      "palette": {
+        "wall": "#304B81",
+        "far": "#262B61",
+        "floor": "#58548D",
+        "front": "#1A2248",
+        "work": "#50688E",
+        "edge": "#829FC3",
+        "accent": "#E879A6",
+        "shade": "#232553",
+        "key": "#80E6C8",
+        "fill": "#5C8BEE"
+      },
+      "colorIntent": "蓝紫夜景，青绿检视灯只照装盒区；粉红只标小焦点，脸部固有色保留。",
+      "cartonFinish": "lilac",
+      "depthStage": "world"
+    }
+  ]
+}

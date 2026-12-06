@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "look": "明亮日间超市；空间用暖白和雾蓝分区，扫码台是色彩焦点。",
+  "references": [
+    {"id":"0m6G8pDtzNs","seconds":11.5,"observation":"绿墙和蓝地各自成块，暖黄光横过空间，红色落在故事用的钟。"},
+    {"id":"NpRAk-5VKlo","seconds":10.4,"observation":"灰白环境留白，蓝门、橙盒、红牌各自标不同信息。"},
+    {"id":"nzbkkEZFM8g","seconds":6.5,"observation":"奶白墙与蓝窗定空间，黄帘、红沙发做中等面积色块。"}
+  ],
+  "roles": {
+    "base": {"keys":["room","fog"],"purpose":"暖浅大面负责亮度，退在动作后面。"},
+    "secondary": {"keys":["floor","rack","counter"],"purpose":"冷地面和浅冷货架拉开空间，柜台的绿聚焦操作区。"},
+    "accent": {"keys":["practical","checkoutAccent","smallCue"],"purpose":"暖色集中在灯与扫码边缘，不平均铺满货架。"},
+    "shadow": {"keys":["hardware"],"purpose":"设备边缘深冷，阴影不能变成大面积脏灰。"}
+  },
+  "swatches": {
+    "room":"#f1dfb3","floor":"#8eacca","counter":"#67ad95","rack":"#a2b8bc","fog":"#deded1",
+    "hardware":"#435b75","practical":"#de9f40","checkoutAccent":"#d87a4b","smallCue":"#b95446"
+  },
+  "objects": {
+    "room":{"role":"base","layer":"background","object":"墙面与顶面"},
+    "fog":{"role":"base","layer":"background","object":"远端空气色"},
+    "floor":{"role":"secondary","layer":"foreground","object":"雾蓝地砖"},
+    "counter":{"role":"secondary","layer":"action","object":"绿柜台"},
+    "rack":{"role":"secondary","layer":"background","object":"浅冷货架"},
+    "hardware":{"role":"shadow","layer":"action","object":"显示器外壳"},
+    "practical":{"role":"accent","layer":"action","object":"暖灯罩"},
+    "checkoutAccent":{"role":"accent","layer":"action","object":"扫码台边"},
+    "smallCue":{"role":"accent","layer":"action","object":"屏幕下缘红色小标"}
+  },
+  "shots": [
+    {"frame":27,"focus":"手把葱送到扫描区","background":"room","visible":["room","floor","rack","counter","practical","checkoutAccent"],"accentAreaMax":0.10},
+    {"frame":142,"focus":"店员一托一掀","background":"room","visible":["room","rack","counter","practical","checkoutAccent"],"accentAreaMax":0.10},
+    {"frame":160,"focus":"条码露出","background":"rack","visible":["rack","counter"],"accentAreaMax":0.08}
+  ]
+}

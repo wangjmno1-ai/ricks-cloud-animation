@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320">
+<title>蓝灰警车的正面试验资产</title>
+<g id="wheels" fill="#252f40" stroke="#222b38" stroke-width="5">
+<path d="M48 246Q50 234 59 232H97Q109 235 111 249L109 286Q108 296 100 300H56Q47 297 46 285Z"/>
+<path d="M309 248Q310 236 323 234H360Q373 238 374 252L373 287Q370 299 361 300H317Q308 298 308 287Z"/>
+<path d="M63 274v19m12-18v19m12-19v18m242-18v18m12-19v19m12-18v18" fill="none" stroke="#455162" stroke-width="3"/>
+</g>
+<g id="mirrors" stroke="#2e3c50" stroke-width="4" stroke-linejoin="round">
+<path d="m106 165-46-7-11 7 5 15 41 4 13-8Z" fill="#657f9b"/>
+<path d="m311 164 46-8 12 6-5 16-43 7-11-8Z" fill="#536b88"/>
+</g>
+<g id="cabin" stroke-linecap="round" stroke-linejoin="round">
+<path d="M78 186Q88 148 107 103L129 83Q209 70 289 84L311 103Q330 146 344 187Z" fill="#536d8c" stroke="#28364c" stroke-width="6"/>
+<path d="M105 146L126 100Q207 89 290 100L314 147L320 174L99 176Z" fill="#334b63" stroke="#2b3c55" stroke-width="4"/>
+<path d="M121 105Q196 94 274 103L281 114Q211 109 161 139L102 165L106 148Z" fill="#638297"/>
+<path d="M131 101L149 100L111 154L106 154ZM147 102l11-1-23 37-10 4Z" fill="#96aeb5" opacity=".67"/>
+<path d="M120 160Q154 149 178 160M268 159Q291 153 310 165" fill="none" stroke="#3b5164" stroke-width="6"/>
+<path d="M126 175L184 168M229 168L283 175" fill="none" stroke="#273548" stroke-width="4"/>
+</g>
+<g id="car-body" stroke-linejoin="round">
+<path d="M96 173Q212 168 324 172L360 200L381 232L374 264L345 283L76 281L48 266L39 233L62 200Z" fill="#516e91" stroke="#27364a" stroke-width="6"/>
+<path d="M96 173Q210 166 324 172L356 198L324 212L97 213L63 200Z" fill="#7d94aa"/>
+<path d="M113 179Q229 174 310 178L329 188L309 195L112 195L91 189Z" fill="#90a6b6"/>
+<path d="M63 202L98 216L93 254L48 251L42 233ZM358 203L321 216L327 255L373 254L378 232Z" fill="#415d7e"/>
+<path d="M54 252L108 259L309 260L369 252L367 267L342 282L77 280L54 269Z" fill="#263d57"/>
+<path d="M58 269L87 278L335 278L358 268L344 280L328 286L95 286L76 281Z" fill="#718295"/>
+</g>
+<g id="grille-and-emblem">
+<path d="M103 218L316 218L302 248L119 249Z" fill="#2a3b51" stroke="#27364b" stroke-width="4"/>
+<path d="M129 227H288M133 237H286" fill="none" stroke="#56677d" stroke-width="3"/>
+<path d="M200 213L210 210L221 214L220 226L211 231L201 226Z" fill="#d2b37c"/>
+<path d="M194 258H226V271H194Z" fill="#c4c6b4" stroke="#869096" stroke-width="2"/>
+<path d="M201 264h18" fill="none" stroke="#536277" stroke-width="2"/>
+</g>
+<g id="headlamps" fill="#e5deb2" stroke="#495b6d" stroke-width="3">
+<path d="M55 218L92 219L98 232L94 241L54 237L49 227Z"/>
+<path d="M327 219L363 217L372 228L362 238L327 241L322 234Z"/>
+<path d="M59 224l29 2m242 0 28-2" stroke="#f8ecc8" stroke-width="3" stroke-linecap="round"/>
+</g>
+<g id="lightbar" stroke-linejoin="round">
+<path d="M137 78L145 54L176 48L246 48L275 55L284 79L267 86H152Z" fill="#344c65" stroke="#263447" stroke-width="5"/>
+<path d="M147 59L175 54H202L201 74L147 73Z" fill="#a94e54"/>
+<path d="M212 54H246L271 60L275 73L212 75Z" fill="#477cad"/>
+<path d="M154 58L176 55L193 55L187 61Z" fill="#e4877e"/>
+<path d="M219 56L244 55L265 60L242 62Z" fill="#88aac9"/>
+</g>
+</svg>
